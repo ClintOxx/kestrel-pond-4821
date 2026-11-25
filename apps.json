@@ -1,0 +1,35 @@
+{
+  "name": "Test builds",
+  "identifier": "dev.kestrelpond.source",
+  "subtitle": "Test builds",
+  "apps": [
+    {
+      "name": "Test app",
+      "bundleIdentifier": "dev.kestrelpond.app",
+      "developerName": "kestrel",
+      "subtitle": "Test builds",
+      "localizedDescription": "Test builds.",
+      "version": "0.3.0",
+      "buildVersion": "0.3.0",
+      "marketingVersion": "0.3.0",
+      "versionDate": "2026-11-25T01:48:27Z",
+      "versionDescription": "Test build.",
+      "downloadURL": "https://github.com/ClintOxx/kestrel-pond-4821/releases/download/v0.3.0/app-0.3.0.ipa",
+      "size": 32708863,
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "0.3.0",
+          "marketingVersion": "0.3.0",
+          "date": "2026-11-25T01:48:27Z",
+          "localizedDescription": "Test build.",
+          "downloadURL": "https://github.com/ClintOxx/kestrel-pond-4821/releases/download/v0.3.0/app-0.3.0.ipa",
+          "size": 32708863
+        }
+      ]
+    }
+  ],
+  "news": []
+}
